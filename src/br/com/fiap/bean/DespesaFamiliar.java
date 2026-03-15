@@ -1,5 +1,5 @@
-// RM: 561848 e xxxxxx
-// Nomes: Guilherme de Araujo Moreira e Joao xxxxxxxxxx
+// RM: 561848 e 562719
+// Nomes: Guilherme de Araujo Moreira e João Vitor Parizotto Rocha
 package br.com.fiap.bean;
 
 public class DespesaFamiliar {
